@@ -114,14 +114,14 @@ Open `http://localhost:5173/` in your browser.
 
 | View | Screenshot |
 | --- | --- |
-| Main Dashboard | ![Lead Tracker Dashboard](./screenshots/dashboard.png) |
-| Leads List | ![Leads List](./screenshots/leads.png) |
-| Edit Lead Mode | ![Edit Leads](./screenshots/edit-leads.png) |
-| Search & Filter | ![Search and Filter](./screenshots/search-filter.png) |
-| CodeZero — Architecture Trace | ![CodeZero Architecture](./screenshots/code0-architecture.png) |
-| CodeZero — Backend Review | ![CodeZero Backend Review](./screenshots/code0-review.png) |
-| CodeZero — Refactor Plan | ![CodeZero Refactor Plan](./screenshots/code0-refactor.png) |
-| CodeZero — Edge-Case Tests | ![CodeZero API Tests](./screenshots/code0-tests.png) |
+| Main Dashboard | ![Lead Tracker Dashboard](./Screenshots/dashboard.png) |
+| Leads List | ![Leads List](./Screenshots/leads.png) |
+| Edit Lead Mode | ![Edit Leads](./Screenshots/edit-leads.png) |
+| Search & Filter | ![Search and Filter](./Screenshots/search-filter.png) |
+| CodeZero — Architecture Trace | ![CodeZero Architecture](./Screenshots/code0-architecture.png) |
+| CodeZero — Backend Review | ![CodeZero Backend Review](./Screenshots/code0-review.png) |
+| CodeZero — Refactor Plan | ![CodeZero Refactor Plan](./Screenshots/code0-refactor.png) |
+| CodeZero — Edge-Case Tests | ![CodeZero API Tests](./Screenshots/code0-tests.png) |
 
 ---
 
